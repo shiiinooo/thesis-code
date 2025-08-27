@@ -1,0 +1,695 @@
+{
+  "Find vibration testing": [
+    1658,
+    2127,
+    4228,
+    4262,
+    4505,
+    5211,
+    5575
+  ],
+  "Find cmg-8": [
+    7028,
+    7035,
+    7042,
+    7049,
+    7056,
+    7063,
+    7070,
+    7077,
+    7084,
+    7091
+  ],
+  "Find cmg 75-75s": [
+    7025,
+    7032,
+    7039,
+    7046,
+    7053,
+    7060,
+    7067,
+    7074,
+    7081,
+    7088
+  ],
+  "Find microsat cmg": [
+    7029,
+    7036,
+    7043,
+    7050,
+    7057,
+    7064,
+    7071,
+    7078,
+    7085,
+    7092
+  ],
+  "Find thermal vacuum chamber": [
+    116,
+    1329,
+    1773,
+    2911,
+    3276,
+    4169,
+    4189,
+    4502,
+    5080,
+    5347,
+    5378,
+    5576,
+    5664
+  ],
+  "Find fine sun sensor": [
+    1309,
+    1361,
+    1364,
+    4204,
+    4938,
+    5254,
+    6743,
+    6744,
+    6746,
+    6751,
+    7126,
+    7195
+  ],
+  "Find space-qualified stepper motor": [
+    251,
+    1771,
+    1820,
+    2248,
+    2991,
+    3713,
+    4924
+  ],
+  "Find hosted payload service": [
+    77,
+    973,
+    1045,
+    1746,
+    1897,
+    2117,
+    3591,
+    3669,
+    4966,
+    5031
+  ],
+  "Find cmg 4-6s": [
+    7030,
+    7037,
+    7044,
+    7051,
+    7058,
+    7065,
+    7072,
+    7079,
+    7086,
+    7093
+  ],
+  "Find downconverter": [
+    130,
+    265,
+    1084,
+    1356,
+    1475,
+    1559,
+    1616,
+    1673,
+    1744,
+    1814,
+    1815,
+    1816,
+    2049,
+    2974,
+    3458,
+    3668,
+    3771,
+    4484,
+    4485,
+    5067
+  ],
+  "Find \u00b5dragonfly bus": [
+    1762,
+    5752,
+    5753,
+    5754
+  ],
+  "Find multi-layer insulation": [],
+  "Find m50 cmg": [
+    2624,
+    7026,
+    7033,
+    7040,
+    7047,
+    7054,
+    7061,
+    7068,
+    7075,
+    7082,
+    7089
+  ],
+  "Find cmg-12": [
+    7027,
+    7034,
+    7041,
+    7048,
+    7055,
+    7062,
+    7069,
+    7076,
+    7083,
+    7090
+  ],
+  "Find cmg 15-45s": [],
+  "Reaction Wheel Unit W45 with consumption greater than 23.2 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W45 with consumption less than 34.8 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W45 with consumption equal to 29 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W45 with consumption greater than 6.08 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W45 with consumption less than 9.12 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W45 with consumption equal to 7.6 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W45 with consumption greater than 134.4 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W45 with consumption less than 201.6 W": [],
+  "Reaction Wheel Unit W45 with consumption equal to 168 W": [
+    1370,
+    1371
+  ],
+  "Reaction Wheel Unit W18ES with consumption greater than 23.2 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18ES with consumption less than 34.8 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18ES with consumption equal to 29 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18ES with consumption greater than 6.08 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18ES with consumption less than 9.12 W": [],
+  "Reaction Wheel Unit W18ES with consumption equal to 7.6 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18ES with consumption greater than 134.4 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18ES with consumption less than 201.6 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18ES with consumption equal to 168 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption greater than 23.2 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption less than 34.8 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption equal to 29 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption greater than 6.08 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption less than 9.12 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption equal to 7.6 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption greater than 134.4 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption less than 201.6 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption equal to 168 W": [],
+  "OBC Core with current greater than 40 ma": [
+    1664
+  ],
+  "OBC Core with current less than 60 ma": [
+    1664
+  ],
+  "OBC Core with current equal to 50 ma": [
+    1664
+  ],
+  "OBC Core with flash memory greater than 0.8 gbit": [
+    1664
+  ],
+  "OBC Core with flash memory less than 1.2 gbit": [
+    1664
+  ],
+  "OBC Core with flash memory equal to 1 gbit": [],
+  "OBC Core with fram greater than 0.4 mb": [
+    1664
+  ],
+  "OBC Core with fram less than 0.6 mb": [
+    1664
+  ],
+  "OBC Core with fram equal to 0.5 mb": [
+    1664
+  ],
+  "Sirius TCM LEON3FT with consumption greater than 1.04 W": [
+    57
+  ],
+  "Sirius TCM LEON3FT with consumption less than 1.56 W": [],
+  "Sirius TCM LEON3FT with consumption equal to 1.3 W": [
+    57
+  ],
+  "Sirius TCM LEON3FT with height greater than 13.76 mm": [
+    57
+  ],
+  "Companies manufacturing multi-layer insulation in Germany": [],
+  "Companies manufacturing cmg-12 in India": [],
+  "Companies manufacturing multi-layer insulation in ": [],
+  "Companies manufacturing m50 cmg in Germany": [],
+  "Companies manufacturing cmg 4-6s in France": [],
+  "Companies manufacturing microsat cmg in United Kingdom": [
+    5514,
+    5515,
+    5920,
+    5921
+  ],
+  "Companies manufacturing cmg-12 in Japan": [],
+  "Companies manufacturing cmg-8 in Germany": [],
+  "Companies manufacturing multi-layer insulation in Japan": [],
+  "Companies manufacturing microsat cmg in Japan": [],
+  "Companies manufacturing microsat cmg in Netherlands": [],
+  "Companies manufacturing thermal vacuum chamber in ": [
+    116,
+    1329,
+    1773,
+    2911,
+    3276,
+    4169,
+    4502,
+    5080,
+    5576,
+    5664
+  ],
+  "Companies manufacturing cmg-8 in Netherlands": [],
+  "Companies manufacturing m50 cmg in United States": [
+    2624
+  ],
+  "Companies manufacturing m50 cmg in France": [],
+  "Companies manufacturing cmg-12 in United Kingdom": [],
+  "Companies manufacturing cmg 4-6s in Germany": [],
+  "Companies manufacturing cmg 75-75s in United States": [],
+  "Reaction Wheel Unit W18ES with consumption greater than 6.08 W and consumption less than 34.8 W": [
+    1369
+  ],
+  "Reaction Wheel Unit W18 with consumption greater than 6.08 W and consumption less than 34.8 W": [
+    1367,
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W18E with consumption greater than 6.08 W and consumption less than 34.8 W": [
+    1368,
+    1369
+  ],
+  "Reaction Wheel Unit W45E with consumption greater than 6.08 W and consumption less than 34.8 W": [
+    1371
+  ],
+  "OBC Core with current greater than 40.0 ma and flash memory less than 1.2 gbit": [
+    1664
+  ],
+  "Reaction Wheel Unit W45 with consumption greater than 6.08 W and consumption less than 34.8 W": [
+    1370,
+    1371
+  ],
+  "Sirius TCM LEON3FT with consumption greater than 1.04 W and height less than 20.64 mm": [
+    57
+  ],
+  "GEN2: CubeTorquer CR0006 with height greater than 8.4 mm and length less than 92.4 mm": [
+    1647
+  ],
+  "Kryten-M3 with consumption greater than 320.0 mW and flash memory less than 4.8 gb": [
+    34
+  ],
+  "GEN2: CubeTorquer CR0010 with height greater than 8.4 mm and length less than 110.4 mm": [
+    1649
+  ],
+  "Products with length greater than 401.6 mm": [
+    1311,
+    1312,
+    1490,
+    1492,
+    1785,
+    1924,
+    1935,
+    2658,
+    2775,
+    2887,
+    2888,
+    3034,
+    4156,
+    4221,
+    4222,
+    4257,
+    4475,
+    4477,
+    4514,
+    4527
+  ],
+  "Products with length greater than 1001.0 mm": [],
+  "Products with length greater than 1600.4 mm": [],
+  "Products with height greater than 394.92 mm": [
+    1329,
+    1488,
+    1491,
+    2108,
+    4530,
+    5238,
+    5713
+  ],
+  "Products with height greater than 987.07 mm": [
+    1329,
+    2108,
+    5238
+  ],
+  "Products with height greater than 1579.23 mm": [
+    1329,
+    5238
+  ],
+  "Products with width greater than 51201.28 mm": [
+    5015
+  ],
+  "Products with width greater than 128000.8 mm": [
+    5015
+  ],
+  "Products with width greater than 204800.32 mm": [
+    5015
+  ],
+  "Products with mass greater than 1040.48 g": [
+    21,
+    22,
+    43,
+    61,
+    62,
+    70,
+    506,
+    1307,
+    1468,
+    1786,
+    1787,
+    1888,
+    1889,
+    1924,
+    2098,
+    2619,
+    2686,
+    2896,
+    3039,
+    3590
+  ],
+  "Products with mass greater than 2600.3 g": [
+    62,
+    1307,
+    1889,
+    3039,
+    3604,
+    3605,
+    3606
+  ],
+  "Products with mass greater than 4160.12 g": [
+    3039,
+    3605,
+    3606
+  ],
+  "Products with mass greater than 3600.03 kg": [
+    1889,
+    3039,
+    3605,
+    3606
+  ],
+  "Products with mass greater than 9000.02 kg": [
+    3606
+  ],
+  "Products with mass greater than 14400.01 kg": [
+    3606
+  ],
+  "Products with consumption greater than 150.12 W": [
+    27,
+    33,
+    34,
+    250,
+    934,
+    1309,
+    1367,
+    1368,
+    1369,
+    1370,
+    1371,
+    2845,
+    4618,
+    4864,
+    4942,
+    4944,
+    5608,
+    5618
+  ],
+  "Products with consumption greater than 375.07 W": [
+    27,
+    33,
+    34,
+    250,
+    934,
+    2845,
+    5608,
+    5618
+  ],
+  "Products with consumption greater than 600.03 W": [],
+  "Products with radiation tolerance greater than 46.0 krad": [
+    1268,
+    2401,
+    2955,
+    4193,
+    4195,
+    4198,
+    4199,
+    4202,
+    4203,
+    4211,
+    4912,
+    4931,
+    5299,
+    5305,
+    5317,
+    5320,
+    5650
+  ],
+  "Products with radiation tolerance greater than 103.75 krad": [
+    4912
+  ],
+  "Find cubesat from on-board computers (obc) companies": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    19,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "Find communication systems from satellite terminals companies": [
+    2913,
+    2914,
+    2915,
+    2916,
+    2918,
+    2919,
+    2922,
+    2928,
+    2929
+  ],
+  "Find electrical and electronic equipment (eee) from reaction wheels companies": [],
+  "Find cubesat from satellite bus & platforms companies": [],
+  "Find satellites and subsystems from reaction wheels companies": [
+    30,
+    35,
+    68,
+    1635,
+    2428,
+    2899,
+    2900,
+    2901,
+    2902,
+    2903,
+    2904,
+    2905,
+    4295,
+    4300,
+    4619,
+    4932,
+    4933,
+    4934,
+    4935,
+    4940
+  ],
+  "Find communication systems from thrusters companies": [
+    24,
+    25,
+    26,
+    28,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    54,
+    68,
+    69
+  ],
+  "Find electrical and electronic equipment (eee) from on-board computers (obc) companies": [
+    58,
+    63,
+    64,
+    65,
+    69,
+    1405,
+    1485,
+    1755,
+    1885,
+    1886,
+    1887,
+    1888,
+    2910,
+    4873,
+    4880,
+    4881,
+    4882,
+    4883,
+    5014,
+    5647
+  ],
+  "Find satellites and subsystems from satellite bus & platforms companies": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "Find communication systems from on-board computers (obc) companies": [],
+  "Find smallsat from thrusters companies": [
+    4798,
+    4801,
+    7112
+  ],
+  "Find electrical and electronic equipment (eee) from satellite bus & platforms companies": [],
+  "Find smallsat from satellite bus & platforms companies": [
+    1729,
+    2500,
+    4700,
+    4703
+  ],
+  "Find smallsat from reaction wheels companies": [
+    5256
+  ],
+  "Find communication systems from satellite bus & platforms companies": [
+    24,
+    25,
+    26,
+    28,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    54,
+    68,
+    69,
+    1402,
+    1403,
+    1408,
+    1716,
+    1725
+  ],
+  "Find microsat cmg from asia region": [],
+  "Find thermal vacuum chamber from north america region": [
+    1773
+  ],
+  "Find microsat cmg from australia region": [],
+  "Find microsat cmg from unknown region": [
+    6818,
+    7026,
+    7033,
+    7040,
+    7047,
+    7054,
+    7061,
+    7068,
+    7075,
+    7082,
+    7089
+  ],
+  "Find thermal vacuum chamber from asia region": [],
+  "Find thermal vacuum chamber from australia region": [],
+  "Find cmg 15-45s from unknown region": [],
+  "Find cmg-8 from europe region": [],
+  "Find unicorn propulsion systems": [],
+  "Solar panels with mass greater than 999999g": [],
+  "Companies manufacturing flux capacitors in Atlantis": [],
+  "Batteries with height greater than 1000000mm": [],
+  "Reaction wheels with diameter equal to -1mm": []
+}

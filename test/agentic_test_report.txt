@@ -1,0 +1,32 @@
+============================================================
+AGENTIC APPROACH TEST RESULTS
+============================================================
+
+📊 SUMMARY:
+   Total test queries: 130
+   Successful queries: 130
+   Success rate: 100.0%
+   Precision: 0.037
+   Recall: 0.038
+   F1 Score: 0.037
+   Average execution time: 2.493s
+   Total execution time: 324.1s
+
+🏆 TOP PERFORMING QUERIES:
+   1. Find cmg-8...
+      F1: 1.000, Precision: 1.000, Recall: 1.000
+   2. Find hosted payload service...
+      F1: 1.000, Precision: 1.000, Recall: 1.000
+   3. Find cmg-12...
+      F1: 1.000, Precision: 1.000, Recall: 1.000
+   4. Kryten-M3 with consumption greater than 320.0 mW a...
+      F1: 1.000, Precision: 1.000, Recall: 1.000
+   5. Find space-qualified stepper motor...
+      F1: 0.286, Precision: 1.000, Recall: 0.167
+
+📁 OUTPUT FILES:
+   - results_agentic.json: Agentic approach results
+   - agentic_test_report.txt: This report
+   - plots/: Visualization plots
+
+============================================================

@@ -1,0 +1,36 @@
+============================================================
+ALL-MIGHTY TEST RESULTS SUMMARY
+============================================================
+
+📊 OVERALL SUMMARY:
+   Total test queries: 130
+   Best approach: RAG
+   Best F1 score: 0.372
+
+🔍 DETAILED METRICS BY APPROACH:
+
+   RAG:
+     Success rate: 87.7%
+     Precision: 0.863
+     Recall: 0.237
+     F1 Score: 0.372
+     Avg execution time: 5.728s
+     Total execution time: 744.7s
+
+   SEMANTIC:
+     Success rate: 100.0%
+     Precision: 0.104
+     Recall: 0.157
+     F1 Score: 0.125
+     Avg execution time: 1.748s
+     Total execution time: 227.2s
+
+📁 OUTPUT FILES:
+   - results_rag.json: RAG approach results
+   - results_semantic.json: Semantic approach results
+   - results_agentic.json: Agentic approach results
+   - comparison_metrics.json: Comparison metrics
+   - plots/: Visualization plots
+   - data/: Analysis data
+
+============================================================

@@ -1,0 +1,21 @@
+query,result_count,query_type,has_results
+Find satellites and subsystems from satellite bus & platforms companies,298,Tag-Based,True
+Find satellites and subsystems from reaction wheels companies,241,Tag-Based,True
+Find cubesat from satellite bus & platforms companies,162,Tag-Based,True
+Find smallsat from reaction wheels companies,136,Tag-Based,True
+Find cubesat from on-board computers (obc) companies,134,Tag-Based,True
+Find smallsat from thrusters companies,106,Tag-Based,True
+Find smallsat from satellite bus & platforms companies,95,Tag-Based,True
+Find communication systems from on-board computers (obc) companies,52,Tag-Based,True
+Find communication systems from satellite bus & platforms companies,45,Tag-Based,True
+Find electrical and electronic equipment (eee) from satellite bus & platforms companies,42,Tag-Based,True
+Find downconverter,22,Simple-Product,True
+Products with length greater than 401.6 mm,20,Single-Attribute,True
+Products with mass greater than 1040.48 g,20,Single-Attribute,True
+Products with consumption greater than 150.12 W,18,Single-Attribute,True
+Products with radiation tolerance greater than 46.0 krad,18,Single-Attribute,True
+Find multi-layer insulation,16,Simple-Product,True
+Find communication systems from thrusters companies,15,Tag-Based,True
+Find thermal vacuum chamber,13,Simple-Product,True
+Find fine sun sensor,12,Simple-Product,True
+Find m50 cmg,11,Simple-Product,True

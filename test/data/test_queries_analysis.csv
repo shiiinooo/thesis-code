@@ -1,0 +1,131 @@
+query,result_count,has_results,query_type,query_length,word_count
+Find vibration testing,7,True,Simple-Product,22,3
+Find cmg-8,10,True,Simple-Product,10,2
+Find cmg 75-75s,10,True,Simple-Product,15,3
+Find microsat cmg,10,True,Simple-Product,17,3
+Find thermal vacuum chamber,13,True,Simple-Product,27,4
+Find fine sun sensor,12,True,Simple-Product,20,4
+Find space-qualified stepper motor,6,True,Simple-Product,34,4
+Find hosted payload service,10,True,Simple-Product,27,4
+Find cmg 4-6s,10,True,Simple-Product,13,3
+Find downconverter,22,True,Simple-Product,18,2
+Find µdragonfly bus,4,True,Simple-Product,19,3
+Find multi-layer insulation,16,True,Simple-Product,27,3
+Find m50 cmg,11,True,Simple-Product,12,3
+Find cmg-12,10,True,Simple-Product,11,2
+Find cmg 15-45s,10,True,Simple-Product,15,3
+Reaction Wheel Unit W45 with consumption greater than 23.2 W,2,True,Single-Attribute,60,10
+Reaction Wheel Unit W45 with consumption less than 34.8 W,2,True,Single-Attribute,57,10
+Reaction Wheel Unit W45 with consumption equal to 29 W,2,True,Single-Attribute,54,10
+Reaction Wheel Unit W45 with consumption greater than 6.08 W,2,True,Single-Attribute,60,10
+Reaction Wheel Unit W45 with consumption less than 9.12 W,2,True,Single-Attribute,57,10
+Reaction Wheel Unit W45 with consumption equal to 7.6 W,2,True,Single-Attribute,55,10
+Reaction Wheel Unit W45 with consumption greater than 134.4 W,2,True,Single-Attribute,61,10
+Reaction Wheel Unit W45 with consumption less than 201.6 W,2,True,Single-Attribute,58,10
+Reaction Wheel Unit W45 with consumption equal to 168 W,2,True,Single-Attribute,55,10
+Reaction Wheel Unit W18ES with consumption greater than 23.2 W,1,True,Single-Attribute,62,10
+Reaction Wheel Unit W18ES with consumption less than 34.8 W,1,True,Single-Attribute,59,10
+Reaction Wheel Unit W18ES with consumption equal to 29 W,1,True,Single-Attribute,56,10
+Reaction Wheel Unit W18ES with consumption greater than 6.08 W,1,True,Single-Attribute,62,10
+Reaction Wheel Unit W18ES with consumption less than 9.12 W,1,True,Single-Attribute,59,10
+Reaction Wheel Unit W18ES with consumption equal to 7.6 W,1,True,Single-Attribute,57,10
+Reaction Wheel Unit W18ES with consumption greater than 134.4 W,1,True,Single-Attribute,63,10
+Reaction Wheel Unit W18ES with consumption less than 201.6 W,1,True,Single-Attribute,60,10
+Reaction Wheel Unit W18ES with consumption equal to 168 W,1,True,Single-Attribute,57,10
+Reaction Wheel Unit W18E with consumption greater than 23.2 W,2,True,Single-Attribute,61,10
+Reaction Wheel Unit W18E with consumption less than 34.8 W,2,True,Single-Attribute,58,10
+Reaction Wheel Unit W18E with consumption equal to 29 W,2,True,Single-Attribute,55,10
+Reaction Wheel Unit W18E with consumption greater than 6.08 W,2,True,Single-Attribute,61,10
+Reaction Wheel Unit W18E with consumption less than 9.12 W,2,True,Single-Attribute,58,10
+Reaction Wheel Unit W18E with consumption equal to 7.6 W,2,True,Single-Attribute,56,10
+Reaction Wheel Unit W18E with consumption greater than 134.4 W,2,True,Single-Attribute,62,10
+Reaction Wheel Unit W18E with consumption less than 201.6 W,2,True,Single-Attribute,59,10
+Reaction Wheel Unit W18E with consumption equal to 168 W,2,True,Single-Attribute,56,10
+OBC Core with current greater than 40 ma,1,True,Single-Attribute,40,8
+OBC Core with current less than 60 ma,1,True,Single-Attribute,37,8
+OBC Core with current equal to 50 ma,1,True,Single-Attribute,36,8
+OBC Core with flash memory greater than 0.8 gbit,1,True,Single-Attribute,48,9
+OBC Core with flash memory less than 1.2 gbit,1,True,Single-Attribute,45,9
+OBC Core with flash memory equal to 1 gbit,1,True,Single-Attribute,42,9
+OBC Core with fram greater than 0.4 mb,1,True,Single-Attribute,38,8
+OBC Core with fram less than 0.6 mb,1,True,Single-Attribute,35,8
+OBC Core with fram equal to 0.5 mb,1,True,Single-Attribute,34,8
+Sirius TCM LEON3FT with consumption greater than 1.04 W,1,True,Single-Attribute,55,9
+Sirius TCM LEON3FT with consumption less than 1.56 W,1,True,Single-Attribute,52,9
+Sirius TCM LEON3FT with consumption equal to 1.3 W,1,True,Single-Attribute,50,9
+Sirius TCM LEON3FT with height greater than 13.76 mm,1,True,Single-Attribute,52,9
+Companies manufacturing multi-layer insulation in Germany,0,False,Geographic,57,6
+Companies manufacturing cmg-12 in India,0,False,Geographic,39,5
+Companies manufacturing multi-layer insulation in ,8,True,Geographic,50,5
+Companies manufacturing m50 cmg in Germany,0,False,Geographic,42,6
+Companies manufacturing cmg 4-6s in France,0,False,Geographic,42,6
+Companies manufacturing microsat cmg in United Kingdom,0,False,Geographic,54,7
+Companies manufacturing cmg-12 in Japan,0,False,Geographic,39,5
+Companies manufacturing cmg-8 in Germany,0,False,Geographic,40,5
+Companies manufacturing multi-layer insulation in Japan,0,False,Geographic,55,6
+Companies manufacturing microsat cmg in Japan,0,False,Geographic,45,6
+Companies manufacturing microsat cmg in Netherlands,0,False,Geographic,51,6
+Companies manufacturing thermal vacuum chamber in ,10,True,Geographic,50,6
+Companies manufacturing cmg-8 in Netherlands,0,False,Geographic,44,5
+Companies manufacturing m50 cmg in United States,1,True,Geographic,48,7
+Companies manufacturing m50 cmg in France,0,False,Geographic,41,6
+Companies manufacturing cmg-12 in United Kingdom,0,False,Geographic,48,6
+Companies manufacturing cmg 4-6s in Germany,0,False,Geographic,43,6
+Companies manufacturing cmg 75-75s in United States,0,False,Geographic,51,7
+Reaction Wheel Unit W18ES with consumption greater than 6.08 W and consumption less than 34.8 W,1,True,Multi-Criteria,95,16
+Reaction Wheel Unit W18 with consumption greater than 6.08 W and consumption less than 34.8 W,3,True,Multi-Criteria,93,16
+Reaction Wheel Unit W18E with consumption greater than 6.08 W and consumption less than 34.8 W,2,True,Multi-Criteria,94,16
+Reaction Wheel Unit W45E with consumption greater than 6.08 W and consumption less than 34.8 W,1,True,Multi-Criteria,94,16
+OBC Core with current greater than 40.0 ma and flash memory less than 1.2 gbit,1,True,Multi-Criteria,78,15
+Reaction Wheel Unit W45 with consumption greater than 6.08 W and consumption less than 34.8 W,2,True,Multi-Criteria,93,16
+Sirius TCM LEON3FT with consumption greater than 1.04 W and height less than 20.64 mm,1,True,Multi-Criteria,85,15
+GEN2: CubeTorquer CR0006 with height greater than 8.4 mm and length less than 92.4 mm,1,True,Multi-Criteria,85,15
+Kryten-M3 with consumption greater than 320.0 mW and flash memory less than 4.8 gb,1,True,Multi-Criteria,82,14
+GEN2: CubeTorquer CR0010 with height greater than 8.4 mm and length less than 110.4 mm,1,True,Multi-Criteria,86,15
+Products with length greater than 401.6 mm,20,True,Single-Attribute,42,7
+Products with length greater than 1001.0 mm,4,True,Single-Attribute,43,7
+Products with length greater than 1600.4 mm,3,True,Single-Attribute,43,7
+Products with height greater than 394.92 mm,7,True,Single-Attribute,43,7
+Products with height greater than 987.07 mm,3,True,Single-Attribute,43,7
+Products with height greater than 1579.23 mm,2,True,Single-Attribute,44,7
+Products with width greater than 51201.28 mm,1,True,Single-Attribute,44,7
+Products with width greater than 128000.8 mm,1,True,Single-Attribute,44,7
+Products with width greater than 204800.32 mm,1,True,Single-Attribute,45,7
+Products with mass greater than 1040.48 g,20,True,Single-Attribute,41,7
+Products with mass greater than 2600.3 g,7,True,Single-Attribute,40,7
+Products with mass greater than 4160.12 g,3,True,Single-Attribute,41,7
+Products with mass greater than 3600.03 kg,4,True,Single-Attribute,42,7
+Products with mass greater than 9000.02 kg,1,True,Single-Attribute,42,7
+Products with mass greater than 14400.01 kg,1,True,Single-Attribute,43,7
+Products with consumption greater than 150.12 W,18,True,Single-Attribute,47,7
+Products with consumption greater than 375.07 W,8,True,Single-Attribute,47,7
+Products with consumption greater than 600.03 W,4,True,Single-Attribute,47,7
+Products with radiation tolerance greater than 46.0 krad,18,True,Single-Attribute,56,8
+Products with radiation tolerance greater than 103.75 krad,2,True,Single-Attribute,58,8
+Find cubesat from on-board computers (obc) companies,134,True,Tag-Based,52,7
+Find communication systems from satellite terminals companies,9,True,Tag-Based,61,7
+Find electrical and electronic equipment (eee) from reaction wheels companies,1,True,Tag-Based,77,10
+Find cubesat from satellite bus & platforms companies,162,True,Tag-Based,53,8
+Find satellites and subsystems from reaction wheels companies,241,True,Tag-Based,61,8
+Find communication systems from thrusters companies,15,True,Tag-Based,51,6
+Find electrical and electronic equipment (eee) from on-board computers (obc) companies,3,True,Tag-Based,86,11
+Find satellites and subsystems from satellite bus & platforms companies,298,True,Tag-Based,71,10
+Find communication systems from on-board computers (obc) companies,52,True,Tag-Based,66,8
+Find smallsat from thrusters companies,106,True,Tag-Based,38,5
+Find electrical and electronic equipment (eee) from satellite bus & platforms companies,42,True,Tag-Based,87,12
+Find smallsat from satellite bus & platforms companies,95,True,Tag-Based,54,8
+Find smallsat from reaction wheels companies,136,True,Tag-Based,44,6
+Find communication systems from satellite bus & platforms companies,45,True,Tag-Based,67,9
+Find microsat cmg from asia region,0,False,Tag-Based,34,6
+Find thermal vacuum chamber from north america region,1,True,Tag-Based,53,8
+Find microsat cmg from australia region,0,False,Tag-Based,39,6
+Find microsat cmg from unknown region,0,False,Tag-Based,37,6
+Find thermal vacuum chamber from asia region,0,False,Tag-Based,44,7
+Find thermal vacuum chamber from australia region,0,False,Tag-Based,49,7
+Find cmg 15-45s from unknown region,0,False,Tag-Based,35,6
+Find cmg-8 from europe region,0,False,Tag-Based,29,5
+Find unicorn propulsion systems,0,False,Simple-Product,31,4
+Solar panels with mass greater than 999999g,0,False,Single-Attribute,43,7
+Companies manufacturing flux capacitors in Atlantis,0,False,Geographic,51,6
+Batteries with height greater than 1000000mm,0,False,Single-Attribute,44,6
+Reaction wheels with diameter equal to -1mm,0,False,Single-Attribute,43,7

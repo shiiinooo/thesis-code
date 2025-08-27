@@ -1,0 +1,8 @@
+,has_results,has_results,result_count,result_count,result_count,query_length,query_length,word_count,word_count
+,count,mean,mean,median,std,mean,median,mean,median
+query_type,,,,,,,,,
+Geographic,19,0.16,1.0,0.0,2.85,46.84,48.0,5.89,6.0
+Multi-Criteria,10,1.0,1.4,1.0,0.7,88.5,89.5,15.4,15.5
+Simple-Product,16,0.94,10.06,10.0,4.86,19.88,18.5,3.12,3.0
+Single-Attribute,63,0.95,2.95,2.0,4.48,50.27,52.0,8.62,9.0
+Tag-Based,22,0.68,60.91,12.0,85.92,54.0,52.5,7.55,7.0
